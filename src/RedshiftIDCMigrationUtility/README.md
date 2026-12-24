@@ -1,6 +1,10 @@
 
 This document guides on how to use the utility to migrate local users, groups and roles from your Redshift instance to AWS IAM Identity Center (IDC) users, groups and roles.
 
+Utility Version: 2.0
+Release Date: TBD
+Description: Enhanced to support migration to IAM identities with Trusted Identity Propagation
+
 Utility Version: 1.0
 Release Date: 06/20/2025
 
